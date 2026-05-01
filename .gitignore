@@ -23,3 +23,15 @@ Gorubi/
 .DS_Store
 Thumbs.db
 .vscode/
+
+# Microsoft Office temp files
+~$*.xlsx
+~$*.xls
+~$*.docx
+~$*.pptx
+
+# Microsoft Office temp files
+~$*.xlsx
+~$*.xls
+~$*.docx
+~$*.pptx
