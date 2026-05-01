@@ -1,0 +1,25 @@
+﻿# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+.env
+
+# Raw/generated LUTO data and outputs
+outputs/
+cma_workshop_reports_v3/
+cma_workshop_interactive/
+Gorubi/
+
+# Large/archive files
+*.zip
+*.7z
+*.tar
+*.gz
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
